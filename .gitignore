@@ -1,0 +1,20 @@
+# PlatformIO build and dependency directories
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS/editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Generated package archives
+*.tar.gz
+*.tgz
+*.zip

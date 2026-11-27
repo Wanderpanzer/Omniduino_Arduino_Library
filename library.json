@@ -1,0 +1,16 @@
+{
+  "name": "Omniduino_Arduino",
+  "version": "1.0.0",
+  "description": "UART command library for controlling Yahboom Omniduino robot car from Arduino-compatible MCUs .",
+  "keywords": "Omniduino, Yahboom, robot car, UART, Arduino, ESP32",
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": [
+    "Omniduino.h"
+  ],
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src"
+  }
+}
